@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASTRAVA ACADEMY — International School of Excellence</title>
+    <meta name="description"
+        content="Astrava Academy adalah sekolah internasional terkemuka dengan kurikulum global, fasilitas modern, dan pembinaan karakter unggul." />
+
+    <!-- Google Fonts: Fraunces (Editorial Serif) & Plus Jakarta Sans (Modern Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="brand" aria-label="Astrava Academy Home">
+                <span class="brand-crest">
+                    <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 2L32 8V17C32 25.5 26 31.8 18 34C10 31.8 4 25.5 4 17V8L18 2Z" fill="#0B192C"
+                            stroke="#EA580C" stroke-width="2" />
+                        <path d="M18 9L23.5 23H20.3L19.1 19.6H14.9L13.7 23H10.5L16 9H18ZM15.8 17H18.2L17 13.4L15.8 17Z"
+                            fill="#FAF7F2" />
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <strong>ASTRAVA</strong>
+                    <small>ACADEMY</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" id="nav-links" aria-label="Navigasi Utama">
+                <a href="#profil" class="nav-link">Profil</a>
+                <a href="#program" class="nav-link">Program</a>
+                <a href="#fasilitas" class="nav-link">Fasilitas</a>
+                <a href="#prestasi" class="nav-link">Prestasi</a>
+                <a href="#kegiatan" class="nav-link">Kegiatan</a>
+                <button class="btn btn-primary btn-sm nav-cta" data-open-modal="ppdb">Daftar Sekarang</button>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="hero">
+            <div class="hero-bg-accent"></div>
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="hero-badge">
+                        <span class="dot"></span>
+                        Penerimaan Siswa Baru 2026/2027 Dibuka
+                    </div>
+                    <h1 class="hero-title">
+                        Membentuk Pemimpin Global yang <em>Visioner</em> &amp; Berkarakter.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Astrava Academy memadukan kurikulum internasional Cambridge &amp; IB dengan teknologi mutakhir,
+                        riset ilmiah, dan pembinaan kepemimpinan untuk generasi masa depan.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg" data-open-modal="ppdb">
+                            Daftar PPDB 2026
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </button>
+                        <a href="#profil" class="btn btn-outline btn-lg">Jelajahi Kampus</a>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="trust-avatars">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80"
+                                alt="Alumni 1" />
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80"
+                                alt="Alumni 2" />
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=100&q=80"
+                                alt="Alumni 3" />
+                        </div>
+                        <p>Dipercaya oleh <strong>1,250+ keluarga</strong> dari 24 negara</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal delay-1">
+                    <div class="hero-image-main">
+                        <img src="assets/kampus-astrava.jpg"
+                            alt="Kampus Astrava Academy" />
+                    </div>
+                    <div class="hero-floating-card">
+                        <div class="floating-icon">★</div>
+                        <div>
+                            <strong>Terakreditasi A+</strong>
+                            <span>Cambridge International &amp; IB World School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= STATISTIK ================= -->
+        <section class="stats-section" id="statistik">
+            <div class="container stats-grid">
+                <div class="stat-item reveal">
+                    <div class="stat-number"><span class="counter" data-target="98">0</span>%</div>
+                    <div class="stat-label">Lulusan Diterima di Universitas Top Dunia</div>
+                </div>
+                <div class="stat-item reveal delay-1">
+                    <div class="stat-number"><span class="counter" data-target="1250">0</span>+</div>
+                    <div class="stat-label">Siswa Aktif dari Berbagai Latar Belakang</div>
+                </div>
+                <div class="stat-item reveal delay-2">
+                    <div class="stat-number"><span class="counter" data-target="45">0</span>+</div>
+                    <div class="stat-label">Penghargaan Olimpiade Internasional</div>
+                </div>
+                <div class="stat-item reveal delay-3">
+                    <div class="stat-number">1:<span class="counter" data-target="10">0</span></div>
+                    <div class="stat-label">Rasio Ideal Guru &amp; Siswa di Kelas</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROFIL SEKOLAH ================= -->
+        <section class="section profile-section" id="profil">
+            <div class="container profile-grid">
+                <div class="profile-images reveal">
+                    <div class="profile-img-primary">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=85"
+                            alt="Diskusi siswa di kelas" />
+                    </div>
+                    <div class="profile-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85"
+                            alt="Pembelajaran interaktif" />
+                    </div>
+                    <div class="profile-exp-badge">
+                        <strong>18+</strong>
+                        <span>Tahun Dedikasi Pendidikan</span>
+                    </div>
+                </div>
+
+                <div class="profile-content reveal delay-1">
+                    <span class="section-eyebrow">Tentang Astrava Academy</span>
+                    <h2 class="section-title">Lebih dari Sekadar Sekolah, Ini Adalah Rumah Inovasi.</h2>
+                    <p class="section-desc">
+                        Didirikan pada tahun 2008, Astrava Academy berkomitmen menciptakan ekosistem belajar yang memicu
+                        rasa ingin tahu, keberanian berpikir kritis, dan empati global.
+                    </p>
+                    <div class="profile-pillars">
+                        <div class="pillar-card">
+                            <div class="pillar-num">01</div>
+                            <div>
+                                <h3>Kurikulum Bilingual Global</h3>
+                                <p>Integrasi standar Cambridge &amp; IB dengan penguatan literasi bahasa Inggris,
+                                    Indonesia, dan Mandarin.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-num">02</div>
+                            <div>
+                                <h3>Pendekatan Personal</h3>
+                                <p>Setiap siswa didampingi mentor akademik untuk memetakan bakat, minat, dan rencana
+                                    studi lanjut.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROGRAM UNGGULAN ================= -->
+        <section class="section programs-section" id="program">
+            <div class="container">
+                <div class="section-header-asymmetric reveal">
+                    <div>
+                        <span class="section-eyebrow">Program Unggulan</span>
+                        <h2 class="section-title">Dirancang untuk Menjawab Tantangan Masa Depan.</h2>
+                    </div>
+                    <p class="section-desc">
+                        Empat jalur spesialisasi yang membekali siswa dengan kompetensi akademik, teknologi, dan
+                        kepemimpinan nyata.
+                    </p>
+                </div>
+
+                <div class="programs-bento">
+                    <article class="program-card program-featured reveal">
+                        <div class="program-tag">Paling Diminati</div>
+                        <div class="program-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2v4" />
+                                <path d="M12 18v4" />
+                                <path d="m4.93 4.93 2.83 2.83" />
+                                <path d="m16.24 16.24 2.83 2.83" />
+                                <path d="M2 12h4" />
+                                <path d="M18 12h4" />
+                                <path d="m4.93 19.07 2.83-2.83" />
+                                <path d="m16.24 7.76 2.83-2.83" />
+                            </svg>
+                        </div>
+                        <h3>STEM &amp; AI Robotics</h3>
+                        <p>Pembelajaran berbasis riset di bidang kecerdasan buatan, rekayasa robotika, dan pemrograman
+                            sejak jenjang menengah.</p>
+                        <button class="program-link" data-open-modal="ppdb">Pelajari Silabus →</button>
+                    </article>
+
+                    <article class="program-card reveal delay-1">
+                        <div class="program-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                                <path d="M2 12h20" />
+                            </svg>
+                        </div>
+                        <h3>Global Diplomacy &amp; IB</h3>
+                        <p>Simulasi sidang PBB (Model UN), debat internasional, dan studi hubungan global.</p>
+                        <button class="program-link" data-open-modal="ppdb">Pelajari Silabus →</button>
+                    </article>
+
+                    <article class="program-card reveal delay-2">
+                        <div class="program-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="m12 19 7-7 3 3-7 7-3-3z" />
+                                <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                                <path d="m2 2 7.586 7.586" />
+                            </svg>
+                        </div>
+                        <h3>Creative Arts &amp; Media</h3>
+                        <p>Studio desain digital, sinematografi, dan seni pertunjukan berstandar industri kreatif.</p>
+                        <button class="program-link" data-open-modal="ppdb">Pelajari Silabus →</button>
+                    </article>
+
+                    <article class="program-card program-wide reveal delay-1">
+                        <div class="program-wide-content">
+                            <div class="program-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                                    <path d="M4 22h16" />
+                                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Leadership &amp; Entrepreneurship</h3>
+                                <p>Inkubator bisnis siswa yang melatih manajemen proyek, literasi finansial, dan
+                                    kepemimpinan sosial melalui proyek nyata.</p>
+                            </div>
+                        </div>
+                        <button class="program-link" data-open-modal="ppdb">Pelajari Silabus →</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FASILITAS ================= -->
+        <section class="section facilities-section" id="fasilitas">
+            <div class="container">
+                <div class="facilities-top reveal">
+                    <div>
+                        <span class="section-eyebrow">Fasilitas Kampus</span>
+                        <h2 class="section-title">Lingkungan Belajar Berkelas Dunia.</h2>
+                    </div>
+                    <div class="facility-tabs" role="tablist">
+                        <button class="tab-btn active" data-filter="all">Semua</button>
+                        <button class="tab-btn" data-filter="akademik">Akademik</button>
+                        <button class="tab-btn" data-filter="olahraga">Olahraga &amp; Seni</button>
+                    </div>
+                </div>
+
+                <div class="facilities-grid">
+                    <div class="facility-card reveal" data-category="akademik">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=85"
+                            alt="Smart Science & Robotics Lab" />
+                        <div class="facility-overlay">
+                            <span class="facility-cat">Akademik</span>
+                            <h3>Smart Science &amp; Robotics Lab</h3>
+                            <p>Laboratorium terpadu dengan peralatan riset modern dan printer 3D.</p>
+                        </div>
+                    </div>
+
+                    <div class="facility-card reveal delay-1" data-category="akademik">
+                        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=85"
+                            alt="Astrava Digital Library" />
+                        <div class="facility-overlay">
+                            <span class="facility-cat">Akademik</span>
+                            <h3>Astrava Digital Library</h3>
+                            <p>Koleksi 25.000+ buku fisik &amp; akses jurnal internasional 24 jam.</p>
+                        </div>
+                    </div>
+
+                    <div class="facility-card reveal delay-2" data-category="olahraga">
+                        <img src="https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?auto=format&fit=crop&w=800&q=85"
+                            alt="Olympic Aquatic Center" />
+                        <div class="facility-overlay">
+                            <span class="facility-cat">Olahraga &amp; Seni</span>
+                            <h3>Olympic Aquatic Center</h3>
+                            <p>Kolam renang indoor berstandar olimpiade dengan sistem pemanas.</p>
+                        </div>
+                    </div>
+
+                    <div class="facility-card reveal delay-3" data-category="olahraga">
+                        <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=800&q=85"
+                            alt="Performing Arts Theater" />
+                        <div class="facility-overlay">
+                            <span class="facility-cat">Olahraga &amp; Seni</span>
+                            <h3>Performing Arts Theater</h3>
+                            <p>Auditorium akustik berkapasitas 600 kursi untuk konser dan teater.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PRESTASI ================= -->
+        <section class="section achievements-section" id="prestasi">
+            <div class="container">
+                <div class="section-header-center reveal">
+                    <span class="section-eyebrow eyebrow-light">Prestasi &amp; Rekognisi</span>
+                    <h2 class="section-title title-light">Jejak Keunggulan di Panggung Dunia.</h2>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="achievement-card reveal">
+                        <span class="ach-year">2026</span>
+                        <h3>Gold Medal — International Robotics Olympiad</h3>
+                        <p>Tim Robotik Astrava meraih medali emas kategori Autonomous Innovation di Seoul, Korea
+                            Selatan.</p>
+                    </div>
+                    <div class="achievement-card reveal delay-1">
+                        <span class="ach-year">2025</span>
+                        <h3>Best Delegation — Harvard Model UN</h3>
+                        <p>Delegasi diplomasi siswa memenangkan penghargaan tertinggi dalam simulasi sidang PBB tingkat
+                            Asia.</p>
+                    </div>
+                    <div class="achievement-card reveal delay-2">
+                        <span class="ach-year">2025</span>
+                        <h3>1st Place — National Science Fair</h3>
+                        <p>Proyek energi terbarukan berbasis bio-filter air karya siswa kelas 11 meraih juara pertama
+                            nasional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= KEGIATAN SISWA ================= -->
+        <section class="section activities-section" id="kegiatan">
+            <div class="container">
+                <div class="section-header-asymmetric reveal">
+                    <div>
+                        <span class="section-eyebrow">Kehidupan Kampus</span>
+                        <h2 class="section-title">Ekstrakurikuler &amp; Komunitas Siswa.</h2>
+                    </div>
+                    <p class="section-desc">
+                        Lebih dari 30 klub minat dan bakat yang mendorong kolaborasi, sportivitas, dan kreativitas di
+                        luar jam kelas.
+                    </p>
+                </div>
+
+                <div class="activities-mosaic">
+                    <div class="activity-item activity-tall reveal">
+                        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=85"
+                            alt="Varsity Basketball" />
+                        <div class="activity-caption">
+                            <h4>Varsity Basketball</h4>
+                            <span>Olahraga</span>
+                        </div>
+                    </div>
+                    <div class="activity-item reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=85"
+                            alt="Astrava Symphony" />
+                        <div class="activity-caption">
+                            <h4>Astrava Symphony</h4>
+                            <span>Musik &amp; Seni</span>
+                        </div>
+                    </div>
+                    <div class="activity-item reveal delay-2">
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=85"
+                            alt="Coding & Hackathon Club" />
+                        <div class="activity-caption">
+                            <h4>Coding &amp; Hackathon</h4>
+                            <span>Teknologi</span>
+                        </div>
+                    </div>
+                    <div class="activity-item activity-wide reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=85"
+                            alt="Social Impact & Volunteering" />
+                        <div class="activity-caption">
+                            <h4>Social Impact &amp; Volunteering</h4>
+                            <span>Kepemimpinan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CTA PENDAFTARAN ================= -->
+        <section class="section cta-section" id="daftar">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <div class="cta-content">
+                        <span class="cta-badge">Beasiswa Prestasi Tersedia</span>
+                        <h2>Siap Memulai Perjalanan Masa Depan Anda di Astrava Academy?</h2>
+                        <p>Jadwalkan tur kampus privat atau daftarkan putra-putri Anda untuk tahun ajaran 2026/2027.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <button class="btn btn-primary btn-lg" data-open-modal="ppdb">Daftar Sekarang</button>
+                        <button class="btn btn-light btn-lg" data-open-modal="tour">Jadwalkan Kunjungan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="brand brand-footer">
+                    <span class="brand-text">
+                        <strong>ASTRAVA</strong>
+                        <small>ACADEMY</small>
+                    </span>
+                </a>
+                <p>Jl. Pendidikan Internasional No. 88, Jakarta Selatan 12950, Indonesia.</p>
+                <p class="footer-contact">admissions@astrava.sch.id &bull; (021) 555-0198</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigasi</h4>
+                <a href="#profil">Profil Sekolah</a>
+                <a href="#program">Program Unggulan</a>
+                <a href="#fasilitas">Fasilitas</a>
+                <a href="#prestasi">Prestasi</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Admisi</h4>
+                <a href="#daftar" data-open-modal="ppdb">Pendaftaran Online</a>
+                <a href="#daftar" data-open-modal="tour">Tur Kampus</a>
+                <a href="#program">Kurikulum IB &amp; Cambridge</a>
+                <a href="#kegiatan">Kegiatan Siswa</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Ikuti Kami</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="YouTube">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Astrava Academy. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- ================= INTERACTIVE MODAL ================= -->
+    <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close" aria-label="Tutup jendela">&times;</button>
+            <span class="section-eyebrow" id="modal-eyebrow">Admisi 2026/2027</span>
+            <h3 id="modal-title">Formulir Pendaftaran Siswa Baru</h3>
+            <p class="modal-desc" id="modal-desc">Isi data singkat di bawah ini, tim admisi kami akan menghubungi Anda
+                dalam 1x24 jam.</p>
+
+            <form id="admission-form" class="modal-form">
+                <div class="form-group">
+                    <label for="parent-name">Nama Orang Tua / Wali</label>
+                    <input type="text" id="parent-name" placeholder="Contoh: Budi Santoso" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Aktif</label>
+                    <input type="email" id="email" placeholder="nama@email.com" required />
+                </div>
+                <div class="form-group">
+                    <label for="grade">Jenjang yang Dituju</label>
+                    <select id="grade" required>
+                        <option value="">Pilih Jenjang</option>
+                        <option value="Primary">Primary School (SD)</option>
+                        <option value="Middle">Middle School (SMP)</option>
+                        <option value="High">High School (SMA / IB Diploma)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Kirim Permintaan</button>
+            </form>
+            <div class="form-success" id="form-success" hidden>
+                <div class="success-icon">✓</div>
+                <h4>Terima Kasih!</h4>
+                <p>Data Anda telah kami terima. Konselor admisi Astrava Academy akan segera menghubungi Anda.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
